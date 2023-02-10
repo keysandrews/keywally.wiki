@@ -2,9 +2,13 @@ Welcome to the keywally wiki!
 
 How to run:
 ./mvnw clean compile 
+
 ./mvnw spring-boot:run
+
 Kill Process:
+
 -lsof -i :8080
+
 -Kill -9 PID
 
 
