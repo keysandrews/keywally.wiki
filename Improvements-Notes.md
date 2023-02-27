@@ -10,5 +10,11 @@ displayPlayer.js:
 - I will need to change Player count when style is changed 
 
 
+Autoscale view:
+- https://www.codeproject.com/Articles/762201/Adjusting-your-Websites-to-Fit-all-Types-of-Resolu
+
+
+Add/Remove/Update Players to the game and their bets
+
 
 
