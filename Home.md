@@ -24,6 +24,3 @@ https://spring.io/guides/gs/spring-boot/
 
 ./mvnw clean package 
  docker build -t horserace .
-docker login phx.ocir.io 
-docker tag horserace phx.ocir.io/ax7unyahplaw/horserace-project/horserace
-docker push phx.ocir.io/ax7unyahplaw/horserace-project/horserace:latest 
